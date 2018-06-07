@@ -1,4 +1,6 @@
-[https://www.dropbox.com/s/h0g7pv7pwc4ovg8/Questions%201_SIRCLO.txt?dl=0](https://www.dropbox.com/s/h0g7pv7pwc4ovg8/Questions%201_SIRCLO.txt?dl=0)import java.util.Scanner;
+[https://www.dropbox.com/s/h0g7pv7pwc4ovg8/Questions%201_SIRCLO.txt?dl=0](https://www.dropbox.com/s/h0g7pv7pwc4ovg8/Questions%201_SIRCLO.txt?dl=0)
+
+import java.util.Scanner;
 
 class NumberPattern9 {
 
