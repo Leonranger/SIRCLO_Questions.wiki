@@ -1,3 +1,7 @@
+[https://www.dropbox.com/s/zmc8hj5cah4qaa7/Questions%202_SIRCLO.txt?dl=0]
+
+(https://www.dropbox.com/s/zmc8hj5cah4qaa7/Questions%202_SIRCLO.txt?dl=0)
+
 #include<iostream>
 #include<cstdlib>
 using namespace std;
